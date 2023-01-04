@@ -79,3 +79,42 @@ Portland Farms offers sliding scale payment system for Summer Camp: 6 different 
 <li>The $50.00 "spot" stood out to me. There are 93, or 24% of total participants, who paid $50. This could either mean that we are serving under-resourced communities or that some of these participants are "bad actors"
 </li>
 </ul>
+<br>
+Next, I wanted to look at aggregate totals for each price point
+<br>
+<img width="508" alt="Screenshot 2023-01-04 at 2 26 37 PM" src="https://user-images.githubusercontent.com/114360846/210661909-347475a6-ae38-4809-b77c-861dbea54c35.png">
+<br>
+<b>Takeaway Points</b>
+<ul>
+<li>“$550 Spot” makes up ~42% of total gross income</li>
+</ul>
+
+<h3>Portland Farms Compared</h3>
+Was asked by manager to compare Portland Farms' costs with competitors
+<br>
+<img width="750" alt="Screenshot 2023-01-04 at 2 30 46 PM" src="https://user-images.githubusercontent.com/114360846/210662378-a9c78b1d-c790-47db-9bc1-427068414184.png">
+<br>
+<b>Takeaway Points</b>
+<ul>
+<li>Our average price per kid is lower than industry average</li>
+<li>However, we currently have the highest “high.” Might be tough to increase this… </li>
+<li>Limitations: Don’t have full financial breakdown of other organizations. This could affect data analysis </li>
+</ul>
+
+<h3>Ideas for Pricing Structure Changes</h3>
+<ol>
+<li>10% Increase Across the Board</li>
+<li>Limit $50 Spot to 50 participants</li>
+<li>Increase High End ($325 and $550 Spots)</li>
+</ol>
+<h4>Option 1: 10% Increase Across the Board</h4>
+<img width="920" alt="Screenshot 2023-01-04 at 2 35 04 PM" src="https://user-images.githubusercontent.com/114360846/210662925-856e75f3-75cc-481d-acc6-ea7d8bf9a517.png">
+<br>
+<b>Takeaway Points</b>
+<ul>
+<li>New total: $92,730.00 <- $8,430 increase from 2022</li>
+<li>Average Per Kid: $238 <- still lower than industry average</li>
+<li>Might be tough to increase $550 to $605 <- Highest competitor is at $525</li>
+</ul>
+
+
