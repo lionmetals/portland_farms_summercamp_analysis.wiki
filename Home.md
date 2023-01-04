@@ -103,9 +103,11 @@ Was asked by manager to compare Portland Farms' costs with competitors
 
 <h3>Ideas for Pricing Structure Changes</h3>
 <ol>
+<b>
 <li>10% Increase Across the Board</li>
 <li>Limit $50 Spot to 50 participants</li>
 <li>Increase High End ($325 and $550 Spots)</li>
+</b>
 </ol>
 <h4>Option 1: 10% Increase Across the Board</h4>
 <img width="920" alt="Screenshot 2023-01-04 at 2 35 04 PM" src="https://user-images.githubusercontent.com/114360846/210662925-856e75f3-75cc-481d-acc6-ea7d8bf9a517.png">
@@ -117,4 +119,36 @@ Was asked by manager to compare Portland Farms' costs with competitors
 <li>Might be tough to increase $550 to $605 <- Highest competitor is at $525</li>
 </ul>
 
+<h4>Option 2: Limit $50 Spot to 50 participants</h4>
+For this hypothetical, I took the 43 extra $50 participants and spread them out into the $100 and $200 Spots. I increased the number of $100 Spot participants by 30 and $150 Spot participants by 13
+<br>
+<img width="929" alt="Screenshot 2023-01-04 at 2 38 24 PM" src="https://user-images.githubusercontent.com/114360846/210663361-e68daba6-6eb2-420c-8828-627313b61a7b.png">
+<br>
+<img width="871" alt="Screenshot 2023-01-04 at 2 41 57 PM" src="https://user-images.githubusercontent.com/114360846/210663808-1eaacbe7-5daa-4ee3-ad41-cdf5853e4941.png">
+<br>
+<b>Takeaway Points</b>
+<ul>
+<li>New total: $87,750.00 <- $3,450 increase from 2022</li>
+<li>Average Per Kid: $226.16 <- still lower than industry average</li>
+<li>Could potentially be making camp unaffordable for some families</li>
+</ul>
 
+<h4>Option 3: Increase High End</h4>
+For this, I increased the $325 spot to $350 and the $550 spot to $600
+<br>
+<img width="891" alt="Screenshot 2023-01-04 at 2 42 47 PM" src="https://user-images.githubusercontent.com/114360846/210663878-1aea6ecd-5846-44dd-84b5-630ec982642a.png">
+<b>Takeaway Points</b>
+<ul>
+<li>New total: $87,750.00 <- $5,150 increase from 2022</li>
+<li>Average Per Kid: $230.54 <- still lower than industry average</li>
+<li>Again, Might be a tough sell. Highest competitor caps out at $525</li>
+</ul>
+
+<h2>Summary</h2>
+<ul>
+<li>We are serving BIPOC and under-resourced communities</li>
+<li>Racial diversity was better in 2022 than in 2019</li>
+<li>Portland Farms’s Pricing Structure is competitive compared to other Summer Camps in Portland</li>
+<li>Lower low ($0 vs. $266) and Higher high ($550 vs $373.29)</li>
+<li>Portland Farms’s average  price per kid ($217) is lower than industry average  ($266 - $373.29)</li>
+<li>3 different options to increase income if Portland Farms desires</li>
