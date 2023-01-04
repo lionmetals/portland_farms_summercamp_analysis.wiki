@@ -152,3 +152,4 @@ For this, I increased the $325 spot to $350 and the $550 spot to $600
 <li>Lower low ($0 vs. $266) and Higher high ($550 vs $373.29)</li>
 <li>Portland Farms’s average  price per kid ($217) is lower than industry average  ($266 - $373.29)</li>
 <li>3 different options to increase income if Portland Farms desires</li>
+</ul>
