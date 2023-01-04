@@ -54,7 +54,6 @@ Instead, created restructured data and created new graph using Portland Census m
 	<li>Still very low participation for American Indian population</li>
 </ul>
 <br>
-<br>
 
 <h3>Portland Farms 2019 vs  Portland Farms 2022</h3>
 <img width="785" alt="Screenshot 2023-01-04 at 2 18 07 PM" src="https://user-images.githubusercontent.com/114360846/210660608-f9d3bea8-2cf6-42e9-aec6-c9dc7c23c01b.png">
@@ -71,8 +70,12 @@ The participants median household income is 22% lower than Portland's median hou
 <img width="710" alt="Screenshot 2022-12-30 at 10 36 49 AM" src="https://user-images.githubusercontent.com/114360846/210102192-322eb8d5-fbb4-4dce-8b3d-ba4a369eea62.png">
 	
 <h3>Financials</h3>
-Portland Farms offers sliding scale payment system for Summer Camp: 6 different payment options from $0 - $550
-Made chart totalling how many participants in each bucket
-![Total Participants per Price Point](https://github.com/lionmetals/zenger_summercamp_analysis/blob/50971e10f5de6817b9c12fffb2204e289f477161/Screenshot%202022-12-30%20at%2010.01.09%20AM.png)
--The $50.00 "spot" stood out to me. There are 93, or 24% of total participants, who paid $50. This could either mean that we are hitting lower-income families, or that some of these participants are "bad actors". 
-
+Portland Farms offers sliding scale payment system for Summer Camp: 6 different payment options from $0 - $550. Made chart totaling how many participants at each price point.
+<br>
+<img width="483" alt="Screenshot 2023-01-04 at 2 23 08 PM" src="https://user-images.githubusercontent.com/114360846/210661362-da4ebbb0-e09f-44db-8085-45e2024bbcd5.png">
+<br>
+<b>Takeaway Points</b>
+<ul>
+<li>The $50.00 "spot" stood out to me. There are 93, or 24% of total participants, who paid $50. This could either mean that we are serving under-resourced communities or that some of these participants are "bad actors"
+</li>
+</ul>
